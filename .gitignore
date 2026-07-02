@@ -1,0 +1,49 @@
+# Rust
+/target
+**/*.rs.bk
+Cargo.lock
+
+# Anchor / Solana
+.anchor
+test-ledger
+**/target
+**/node_modules
+**/dist
+**/build
+**/.anchor
+**/.solana
+
+# TypeScript / JavaScript
+*.tsbuildinfo
+yarn-error.log
+package-lock.json
+pnpm-lock.yaml
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs & Environment
+*.log
+.env
+.env.local
+.env.*.local
+
+# Important - Never commit these!
+**/target/deploy/*.json
+keypair.json
+id.json
+
+# Temporary files
+*.tmp
+*.bak
+
+# Coverage & Cache
+lcov.info
+coverage/
+cache/
+ledger/
